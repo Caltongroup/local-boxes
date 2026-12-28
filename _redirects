@@ -4,3 +4,6 @@
 /directory/   /    301
 /boxes        /    301
 /boxes/       /    301
+# Old alias: one 301 straight to the clean listing URL.
+/boxes/jetson-agx-orin-64gb       /boxes/jetson-agx-orin-64  301
+/boxes/jetson-agx-orin-64gb.html  /boxes/jetson-agx-orin-64  301
